@@ -53,7 +53,7 @@ export function isVersionAtLeast(version: string | undefined, minVersion: string
 
     try {
         return semver.gte(version, minVersion);
-    } catch (e) {
+    } catch {
         return false;
     }
 }
