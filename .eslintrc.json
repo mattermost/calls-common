@@ -501,20 +501,15 @@
       "extends": "plugin:@typescript-eslint/recommended",
       "rules": {
         "@typescript-eslint/ban-ts-ignore": 0,
-        "@typescript-eslint/ban-types": 1,
+        "@typescript-eslint/no-unsafe-function-type": 1,
+        "@typescript-eslint/no-wrapper-object-types": 1,
+        "@typescript-eslint/no-empty-object-type": 1,
         "@typescript-eslint/ban-ts-comment": 0,
         "@typescript-eslint/no-var-requires": 0,
         "@typescript-eslint/prefer-interface": 0,
         "@typescript-eslint/explicit-function-return-type": 0,
         "@typescript-eslint/explicit-module-boundary-types": 0,
         "@typescript-eslint/no-explicit-any": 1,
-        "@typescript-eslint/indent": [
-          2,
-          4,
-          {
-            "SwitchCase": 0
-          }
-        ],
         "@typescript-eslint/no-use-before-define": [
           2,
           {
